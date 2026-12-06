@@ -79,9 +79,10 @@ to it are not eligible.
 
 ### Access to support tickets via direct URL
 
-Access to a support ticket via its direct URL is expected behavior. A ticket can be opened and
-followed without an account; the random, unguessable ticket identifier in the URL is what grants
-access to it, in the same way as a shared link.
+Access to a support ticket via its direct URL is expected behavior.
+
+Reason: a ticket can be opened and followed without an account; the random, unguessable ticket
+identifier in the URL is what grants access to it, in the same way as a shared link.
 
 ### OpenCryptoPay payments with `minCompletionStatus = TX_MEMPOOL`
 
