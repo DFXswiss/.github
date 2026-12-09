@@ -1,0 +1,113 @@
+# DFX.swiss Security Policy and Bug Bounty Program
+
+This document is the DFX.swiss security policy and the complete definition of the DFX.swiss bug
+bounty program: how to report, what is in scope and what is not, risk levels and rewards, and the
+rules and intended behavior specific to DFX.swiss. The program runs on the Hacking-Lab platform of
+Compass Security; the
+[Compass Security program page](https://bugbounty.compass-security.com/service-details.html?id=14)
+refers to this document for scope, rewards and rules.
+
+This document may be updated at any time; the version on the default branch (`main`) of
+[DFXswiss/.github](https://github.com/DFXswiss/.github) applies. Every change goes through a pull
+request, so the git history of this file is its change log.
+
+## How to report
+
+- **Vulnerabilities:** submit them through the Hacking-Lab bug bounty platform:
+  <https://bugbounty.hacking-lab.com/bugbounty> (program "DFX.swiss").
+- **Security incidents** (for example a compromised account or a suspicious transaction): contact
+  the DFX.swiss support team at <https://app.dfx.swiss/support>.
+
+Please do not report vulnerabilities through public GitHub issues, pull requests or discussions.
+
+The program follows the Compass Security
+[Platform Standards](https://bugbounty.compass-security.com/platform-standards.html) and
+[Terms and Conditions](https://bugbounty.compass-security.com/t&c.html). They define general rules of
+engagement, eligibility for bounty rewards, netiquette, confidentiality requirements, and further
+legal guidelines that apply to all participants.
+
+## Scope and rewards
+
+Rewards in CHF per severity.
+
+| Scope       | Low     | Medium       | High           | Critical        |
+| ----------- | ------- | ------------ | -------------- | --------------- |
+| High Risk   | CHF 500 | CHF 500-5120 | CHF 5120-20000 | CHF 20000-50000 |
+| Medium Risk | CHF 300 | CHF 300-1280 | CHF 1280-5120  | CHF 5120-10000  |
+| Low Risk    | CHF 100 | CHF 100      | CHF 100-256    | CHF 256-500     |
+
+### High Risk
+
+Applicable to vulnerabilities for in-scope assets in Medium or Low scopes that enable **significant
+direct financial damage** to DFX, its customers or merchants, including:
+
+- Unauthorized access to, transfer or theft of funds.
+- Manipulation of financial transactions, balances or settlements.
+- Unauthorized creation or withdrawal of funds.
+- Exploitation of payment processing or exchange mechanisms resulting in direct financial loss.
+
+Eligibility for the High Risk scope requires a demonstrated, practical financial impact. Theoretical
+financial losses alone do not qualify. The bounty is determined based on severity, exploitability and
+demonstrated financial exposure. The maximum bounty of CHF 50000 is reserved for vulnerabilities with
+exceptional financial impact.
+
+### Medium Risk
+
+- <https://api.dfx.swiss/> — the DFX API, the core target of the program
+- <https://app.dfx.swiss/> — the DFX web app (buy, sell, swap, KYC, support)
+
+### Low Risk
+
+- <https://dfx.swiss/> — the DFX.swiss website
+- [CODE] <https://github.com/DFXswiss/landing-page>
+- [CODE] <https://github.com/DFXswiss/btc-wallet>
+- [CODE] <https://github.com/DFXswiss/frankencoin-wallet>
+
+## Excluded items
+
+No rewards are granted for reported vulnerabilities on these targets:
+
+- All assets not listed under [Scope and rewards](#scope-and-rewards)
+- Any 3rd Party-Services (M365, O365, Atlassian, Azure, etc.)
+- Code forked from external repositories and forked files left untouched
+- Code intended for demo, testing purpose (non-production code)
+
+## Program-specific rules and intended behavior
+
+The following behavior is intended or an accepted risk. Reports whose demonstrated impact is limited
+to it are not eligible.
+
+### Access to support tickets via direct URL
+
+Access to a support ticket via its direct URL is expected behavior.
+
+Reason: a ticket can be opened and followed without an account; the random, unguessable ticket
+identifier in the URL is what grants access to it, in the same way as a shared link.
+
+### OpenCryptoPay payments with `minCompletionStatus = TX_MEMPOOL`
+
+For OpenCryptoPay payments configured with `minCompletionStatus = TX_MEMPOOL`, merchants explicitly
+accept the risk of releasing goods or services based on a provisional payment state and are expected
+to verify the correct final settlement during reconciliation. Reports are not eligible where the
+demonstrated impact is limited to missing, incorrect, false, or manipulated provisional settlement
+information within this accepted risk.
+
+Reason: merchants choose this setting knowingly to trade the finality of a payment for speed at the
+point of sale; the final settlement remains verifiable.
+
+## Acknowledgement
+
+DFX.swiss may give public acknowledgment to individuals who have identified significant
+vulnerabilities under the program and received bounties. On DFX.swiss acknowledge, Compass might
+also choose to acknowledge you on websites or printed materials, unless you specifically request
+your name to be excluded.
+
+## References
+
+- RFC 9116 security.txt: <https://dfx.swiss/.well-known/security.txt>,
+  <https://api.dfx.swiss/.well-known/security.txt>, <https://app.dfx.swiss/.well-known/security.txt>
+- Compass Security program page:
+  <https://bugbounty.compass-security.com/service-details.html?id=14>; the text Compass publishes
+  there is maintained in [bug-bounty/compass-program.md](bug-bounty/compass-program.md)
+- [Platform Standards](https://bugbounty.compass-security.com/platform-standards.html)
+- [Terms & Conditions](https://bugbounty.compass-security.com/t&c.html)
