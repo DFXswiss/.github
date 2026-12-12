@@ -59,6 +59,7 @@ exceptional financial impact.
 ### Low Risk
 
 - <https://dfx.swiss/> — the DFX.swiss website
+- <https://docs.dfx.swiss/> — the DFX.swiss documentation
 - [CODE] <https://github.com/DFXswiss/landing-page>
 - [CODE] <https://github.com/DFXswiss/btc-wallet>
 - [CODE] <https://github.com/DFXswiss/frankencoin-wallet>
