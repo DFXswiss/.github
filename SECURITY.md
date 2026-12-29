@@ -1,5 +1,16 @@
 # DFX.swiss Security Policy and Bug Bounty Program
 
+## The program in three sentences
+
+1. In principle, everything reachable under the domain dfx.swiss is in scope.
+2. DFX.swiss regards customer data and funds as especially worth protecting.
+3. High Risk is everything that gives outside persons access to customer data they should not see, or
+   access to financial assets they must not have access to.
+
+The exceptions are listed under [Excluded items](#excluded-items).
+
+## About this document
+
 This document is the DFX.swiss security policy and the complete definition of the DFX.swiss bug
 bounty program: how to report, what is in scope and what is not, risk levels and rewards, and the
 rules and intended behavior specific to DFX.swiss. The program runs on the Hacking-Lab platform of
@@ -46,8 +57,15 @@ Rewards in CHF per severity.
 
 ### High Risk
 
-Applicable to vulnerabilities for in-scope assets in Medium or Low scopes that give outside persons
-access to financial assets they must not have access to, or to customer data they should not see.
+High Risk is everything that gives outside persons access to customer data they should not see, or
+access to financial assets they must not have access to. This applies to every in-scope asset, also
+to those assigned to Medium Risk or Low Risk below.
+
+**Unauthorized access to customer data**, including:
+
+- Reading or exporting personal data of other customers.
+- Access to KYC documents or identification data of other customers.
+- Access to account or transaction data of other customers that is not public.
 
 **Unauthorized access to financial assets** of DFX, its customers or merchants, including:
 
@@ -56,12 +74,6 @@ access to financial assets they must not have access to, or to customer data the
 - Unauthorized creation or withdrawal of funds.
 - Exploitation of payment processing or exchange mechanisms resulting in direct financial loss.
 
-**Unauthorized access to customer data**, including:
-
-- Reading or exporting personal data of other customers.
-- Access to KYC documents or identification data of other customers.
-- Access to account or transaction data of other customers that is not public.
-
 Eligibility for the High Risk scope requires a demonstrated, practical impact on financial assets or
 customer data. Theoretical impact alone does not qualify. The bounty is determined based on severity,
 exploitability and the demonstrated exposure of funds or customer data. The maximum bounty of CHF
@@ -69,7 +81,7 @@ exploitability and the demonstrated exposure of funds or customer data. The maxi
 
 ### Medium Risk
 
-- <https://api.dfx.swiss/> — the DFX API, the core target of the program
+- <https://api.dfx.swiss/> — the DFX API, an especially relevant target
 - <https://app.dfx.swiss/> — the DFX web app (buy, sell, swap, KYC, support)
 
 ### Low Risk
