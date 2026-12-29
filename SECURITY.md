@@ -47,6 +47,12 @@ all of its subdomains, except for the [excluded items](#excluded-items). Example
 - <https://app.dfx.swiss/> — the DFX web app (buy, sell, swap, KYC, support)
 - <https://dfx.swiss/> — the DFX.swiss website
 - <https://docs.dfx.swiss/> — the DFX.swiss documentation
+- <https://dev.api.dfx.swiss/> — the development environment of the DFX API
+
+The development environment under `dfx.swiss` is in scope: whatever can be abused there, for example
+on <https://dev.api.dfx.swiss/>, is eligible for the bug bounty. You do not have to attack the
+production infrastructure. The staging environment does not count, see
+[Excluded items](#excluded-items).
 
 The code of these repositories is also in scope:
 
@@ -111,9 +117,8 @@ No rewards are granted for reported vulnerabilities on these targets:
 - Any 3rd Party-Services (M365, O365, Atlassian, Azure, etc.), also when served under a `dfx.swiss`
   subdomain
 - Code forked from external repositories and forked files left untouched
-- Code intended for demo, testing purpose (non-production code) and non-production environments, such
-  as development, staging and test hosts under `dfx.swiss`. Exception: a finding there that
-  demonstrably gives access to real customer data or real funds counts under [High Risk](#high-risk)
+- Code intended for demo, testing purpose (non-production code)
+- The staging environment: staging hosts under `dfx.swiss` do not count
 
 ## Program-specific rules and intended behavior
 
