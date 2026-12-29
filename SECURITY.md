@@ -7,7 +7,8 @@
 3. High Risk is everything that gives outside persons access to customer data they should not see, or
    access to financial assets they must not have access to.
 
-The exceptions are listed under [Excluded items](#excluded-items).
+The exceptions are listed under [Excluded items](#excluded-items) and
+[Program-specific rules and intended behavior](#program-specific-rules-and-intended-behavior).
 
 ## About this document
 
@@ -99,7 +100,8 @@ financial assets, for example:
 
 ### Low Risk
 
-Low Risk is a weakness without a demonstrated effect on customers, their data or their funds.
+Low Risk is a weakness without a demonstrated effect on DFX.swiss, its customers, their data or
+their funds.
 
 ## Excluded items
 
