@@ -40,16 +40,27 @@ legal guidelines that apply to all participants.
 ## Scope and rewards
 
 In principle, everything reachable under the domain `dfx.swiss` is in scope: the domain itself and
-all of its subdomains, except for the [excluded items](#excluded-items). The lists below assign
-assets to risk levels; they are not a closed list of the assets under `dfx.swiss`. Assets outside
-`dfx.swiss` are in scope only if they are listed below.
+all of its subdomains, except for the [excluded items](#excluded-items). Examples:
 
-**DFX.swiss regards customer data and funds as especially worth protecting.** Vulnerabilities that
-give outside persons access to either of them are therefore rated [High Risk](#high-risk).
+- <https://api.dfx.swiss/> — the DFX API, an especially relevant target
+- <https://app.dfx.swiss/> — the DFX web app (buy, sell, swap, KYC, support)
+- <https://dfx.swiss/> — the DFX.swiss website
+- <https://docs.dfx.swiss/> — the DFX.swiss documentation
 
-Rewards in CHF per severity.
+The code of these repositories is also in scope:
 
-| Scope       | Low     | Medium       | High           | Critical        |
+- <https://github.com/DFXswiss/landing-page>
+- <https://github.com/DFXswiss/frankencoin-wallet>
+
+Other assets outside `dfx.swiss` are not in scope.
+
+**DFX.swiss regards customer data and funds as especially worth protecting.** The risk level of a
+finding therefore depends only on its impact, that is, on what it gives an outside person access to
+or what harm it causes. It never depends on the domain, host or repository where it was found.
+
+Rewards in CHF per risk level and severity.
+
+| Risk level  | Low     | Medium       | High           | Critical        |
 | ----------- | ------- | ------------ | -------------- | --------------- |
 | High Risk   | CHF 500 | CHF 500-5120 | CHF 5120-20000 | CHF 20000-50000 |
 | Medium Risk | CHF 300 | CHF 300-1280 | CHF 1280-5120  | CHF 5120-10000  |
@@ -58,8 +69,7 @@ Rewards in CHF per severity.
 ### High Risk
 
 High Risk is everything that gives outside persons access to customer data they should not see, or
-access to financial assets they must not have access to. This applies to every in-scope asset, also
-to those assigned to Medium Risk or Low Risk below.
+access to financial assets they must not have access to.
 
 **Unauthorized access to customer data**, including:
 
@@ -74,25 +84,22 @@ to those assigned to Medium Risk or Low Risk below.
 - Unauthorized creation or withdrawal of funds.
 - Exploitation of payment processing or exchange mechanisms resulting in direct financial loss.
 
-Eligibility for the High Risk scope requires a demonstrated, practical impact on financial assets or
-customer data. Theoretical impact alone does not qualify. The bounty is determined based on severity,
+Eligibility for High Risk requires a demonstrated, practical impact on financial assets or customer
+data. Theoretical impact alone does not qualify. The bounty is determined based on severity,
 exploitability and the demonstrated exposure of funds or customer data. The maximum bounty of CHF
 50000 is reserved for vulnerabilities with exceptional impact on funds or customer data.
 
 ### Medium Risk
 
-- <https://api.dfx.swiss/> — the DFX API, an especially relevant target
-- <https://app.dfx.swiss/> — the DFX web app (buy, sell, swap, KYC, support)
+Medium Risk is a finding that harms customers or DFX.swiss without giving access to customer data or
+financial assets, for example:
+
+- Bypassing a security control.
+- Changing data or settings that are neither customer data nor financial.
 
 ### Low Risk
 
-Everything else reachable under `dfx.swiss`, unless a finding qualifies for [High Risk](#high-risk),
-and the listed code repositories:
-
-- <https://dfx.swiss/> — the DFX.swiss website
-- <https://docs.dfx.swiss/> — the DFX.swiss documentation
-- [CODE] <https://github.com/DFXswiss/landing-page>
-- [CODE] <https://github.com/DFXswiss/frankencoin-wallet>
+Low Risk is a weakness without a demonstrated effect on customers, their data or their funds.
 
 ## Excluded items
 
