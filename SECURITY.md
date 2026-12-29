@@ -28,6 +28,14 @@ legal guidelines that apply to all participants.
 
 ## Scope and rewards
 
+In principle, everything reachable under the domain `dfx.swiss` is in scope: the domain itself and
+all of its subdomains, except for the [excluded items](#excluded-items). The lists below assign
+assets to risk levels; they are not a closed list of the assets under `dfx.swiss`. Assets outside
+`dfx.swiss` are in scope only if they are listed below.
+
+**DFX.swiss regards customer data and funds as especially worth protecting.** Vulnerabilities that
+give outside persons access to either of them are therefore rated [High Risk](#high-risk).
+
 Rewards in CHF per severity.
 
 | Scope       | Low     | Medium       | High           | Critical        |
@@ -38,18 +46,26 @@ Rewards in CHF per severity.
 
 ### High Risk
 
-Applicable to vulnerabilities for in-scope assets in Medium or Low scopes that enable **significant
-direct financial damage** to DFX, its customers or merchants, including:
+Applicable to vulnerabilities for in-scope assets in Medium or Low scopes that give outside persons
+access to financial assets they must not have access to, or to customer data they should not see.
+
+**Unauthorized access to financial assets** of DFX, its customers or merchants, including:
 
 - Unauthorized access to, transfer or theft of funds.
 - Manipulation of financial transactions, balances or settlements.
 - Unauthorized creation or withdrawal of funds.
 - Exploitation of payment processing or exchange mechanisms resulting in direct financial loss.
 
-Eligibility for the High Risk scope requires a demonstrated, practical financial impact. Theoretical
-financial losses alone do not qualify. The bounty is determined based on severity, exploitability and
-demonstrated financial exposure. The maximum bounty of CHF 50000 is reserved for vulnerabilities with
-exceptional financial impact.
+**Unauthorized access to customer data**, including:
+
+- Reading or exporting personal data of other customers.
+- Access to KYC documents or identification data of other customers.
+- Access to account or transaction data of other customers that is not public.
+
+Eligibility for the High Risk scope requires a demonstrated, practical impact on financial assets or
+customer data. Theoretical impact alone does not qualify. The bounty is determined based on severity,
+exploitability and the demonstrated exposure of funds or customer data. The maximum bounty of CHF
+50000 is reserved for vulnerabilities with exceptional impact on funds or customer data.
 
 ### Medium Risk
 
@@ -58,20 +74,26 @@ exceptional financial impact.
 
 ### Low Risk
 
+Everything else reachable under `dfx.swiss`, unless a finding qualifies for [High Risk](#high-risk),
+and the listed code repositories:
+
 - <https://dfx.swiss/> — the DFX.swiss website
 - <https://docs.dfx.swiss/> — the DFX.swiss documentation
 - [CODE] <https://github.com/DFXswiss/landing-page>
-- [CODE] <https://github.com/DFXswiss/btc-wallet>
 - [CODE] <https://github.com/DFXswiss/frankencoin-wallet>
 
 ## Excluded items
 
 No rewards are granted for reported vulnerabilities on these targets:
 
-- All assets not listed under [Scope and rewards](#scope-and-rewards)
-- Any 3rd Party-Services (M365, O365, Atlassian, Azure, etc.)
+- The DFX BTC Taro wallet app (Taro app) and its code at <https://github.com/DFXswiss/btc-wallet>
+- All assets outside `dfx.swiss` that are not listed under [Scope and rewards](#scope-and-rewards)
+- Any 3rd Party-Services (M365, O365, Atlassian, Azure, etc.), also when served under a `dfx.swiss`
+  subdomain
 - Code forked from external repositories and forked files left untouched
-- Code intended for demo, testing purpose (non-production code)
+- Code intended for demo, testing purpose (non-production code) and non-production environments, such
+  as development, staging and test hosts under `dfx.swiss`. Exception: a finding there that
+  demonstrably gives access to real customer data or real funds counts under [High Risk](#high-risk)
 
 ## Program-specific rules and intended behavior
 
