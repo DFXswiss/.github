@@ -18,6 +18,8 @@ curl -s https://bugbounty.hacking-lab.com/api/pub/v1/programs \
   | diff - bug-bounty/compass-program.md && echo "published text matches"
 ```
 
-The program text stays generic: it names the core target and links to
-[SECURITY.md](../SECURITY.md), which defines scope, risk levels and rewards, exclusions,
-program-specific rules and intended behavior. Change those in SECURITY.md, not here.
+The program text carries the three central statements of the program in the same wording as
+[SECURITY.md](../SECURITY.md) and links to that file for everything else: the details of scope, risk
+levels and rewards, exclusions, program-specific rules and intended behavior. Change those details in
+SECURITY.md, not here. Keep the three statements identical in both files: a change to one of them
+changes both files in the same pull request.
