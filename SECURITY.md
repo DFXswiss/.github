@@ -54,6 +54,11 @@ on <https://dev.api.dfx.swiss/>, is eligible for the bug bounty. You do not have
 production infrastructure. The staging environment does not count, see
 [Excluded items](#excluded-items).
 
+A finding demonstrated in the development environment is rated as if it had been demonstrated in
+production, provided the same flaw exists in production. A flaw that exists only in the development
+environment, for example in test configuration, test accounts or test data, is rated Low Risk at
+most.
+
 The code of these repositories is also in scope:
 
 - <https://github.com/DFXswiss/landing-page>
@@ -81,6 +86,8 @@ access to financial assets they must not have access to.
 **Unauthorized access to customer data**, including:
 
 - Reading or exporting personal data of other customers.
+- Changing personal, account or payout data of other customers without authorization, for example the
+  bank account or e-mail address of another customer.
 - Access to KYC documents or identification data of other customers.
 - Access to account or transaction data of other customers that is not public.
 
@@ -117,7 +124,8 @@ No rewards are granted for reported vulnerabilities on these targets:
 - Any 3rd Party-Services (M365, O365, Atlassian, Azure, etc.), also when served under a `dfx.swiss`
   subdomain
 - Code forked from external repositories and forked files left untouched
-- Code intended for demo, testing purpose (non-production code)
+- Code intended for demo, testing purpose (non-production code); this refers to code, not to the
+  development environment, which is in scope
 - The staging environment: staging hosts under `dfx.swiss` do not count
 
 ## Program-specific rules and intended behavior
@@ -142,6 +150,29 @@ information within this accepted risk.
 
 Reason: merchants choose this setting knowingly to trade the finality of a payment for speed at the
 point of sale; the final settlement remains verifiable.
+
+### Issues that are already documented
+
+Issues already documented in source code comments (for example TODO, FIXME), public issues or
+development roadmaps are not eligible.
+
+Reason: DFX.swiss develops in public; an issue that is already documented there is known and not a
+new finding.
+
+### Findings that require a compromised third party
+
+Findings requiring the compromise of trusted third-party services, repositories, RPC providers or
+token metadata sources are not eligible.
+
+Reason: such a finding presupposes a successful attack on a party outside this program.
+
+### Transaction details in WalletConnect confirmation dialogs
+
+Missing or incomplete transaction details in WalletConnect confirmation dialogs are not eligible,
+unless the transaction differs from what is presented to the user.
+
+Reason: the transaction that is executed is the one that is shown; the missing detail alone causes no
+harm.
 
 ## Acknowledgement
 
