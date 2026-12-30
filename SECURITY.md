@@ -5,7 +5,7 @@
 1. In principle, everything reachable under the domain dfx.swiss is in scope.
 2. DFX.swiss regards customer data and funds as especially worth protecting.
 3. High Risk is everything that gives outside persons access to customer data they should not see, or
-   access to financial assets they must not have access to.
+   control over financial assets they must not have control over.
 
 The exceptions are listed under [Excluded items](#excluded-items) and
 [Program-specific rules and intended behavior](#program-specific-rules-and-intended-behavior).
@@ -62,8 +62,9 @@ The code of these repositories is also in scope:
 Other assets outside `dfx.swiss` are not in scope.
 
 **DFX.swiss regards customer data and funds as especially worth protecting.** The risk level of a
-finding therefore depends only on its impact, that is, on what it gives an outside person access to
-or what harm it causes. It never depends on the domain, host or repository where it was found.
+finding therefore depends only on its impact, that is, on which customer data it gives an outside
+person access to, which financial assets it gives them control over, or what harm it causes. It
+never depends on the domain, host or repository where it was found.
 
 Rewards in CHF per risk level and severity.
 
@@ -76,7 +77,7 @@ Rewards in CHF per risk level and severity.
 ### High Risk
 
 High Risk is everything that gives outside persons access to customer data they should not see, or
-access to financial assets they must not have access to.
+control over financial assets they must not have control over.
 
 **Unauthorized access to customer data**, including:
 
@@ -84,9 +85,9 @@ access to financial assets they must not have access to.
 - Access to KYC documents or identification data of other customers.
 - Access to account or transaction data of other customers that is not public.
 
-**Unauthorized access to financial assets** of DFX, its customers or merchants, including:
+**Unauthorized control over financial assets** of DFX, its customers or merchants, including:
 
-- Unauthorized access to, transfer or theft of funds.
+- Unauthorized disposal, transfer or theft of funds.
 - Manipulation of financial transactions, balances or settlements.
 - Unauthorized creation or withdrawal of funds.
 - Exploitation of payment processing or exchange mechanisms resulting in direct financial loss.
@@ -99,7 +100,7 @@ exploitability and the demonstrated exposure of funds or customer data. The maxi
 ### Medium Risk
 
 Medium Risk is a finding that harms customers or DFX.swiss without giving access to customer data or
-financial assets, for example:
+control over financial assets, for example:
 
 - Bypassing a security control.
 - Changing data or settings that are neither customer data nor financial.
