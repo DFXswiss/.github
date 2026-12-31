@@ -14,7 +14,7 @@ DFX.swiss serves as a bridge between banks and the crypto space, providing easy 
 # The Program in Three Sentences
 * In principle, everything reachable under the domain dfx.swiss is in scope.
 * DFX.swiss regards customer data and funds as especially worth protecting.
-* High Risk is everything that gives outside persons access to customer data they should not see, or access to financial assets they must not have access to.
+* High Risk is everything that gives outside persons access to customer data they should not see, or control over financial assets they must not have control over.
 
 [File a Bug +btn-link+](https://bugbounty.hacking-lab.com/bugbounty)
 
