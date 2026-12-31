@@ -50,10 +50,9 @@ all of its subdomains, except for the [excluded items](#excluded-items). Example
 - <https://docs.dfx.swiss/> — the DFX.swiss documentation
 - <https://dev.api.dfx.swiss/> — the development environment of the DFX API
 
-The code of these repositories is also in scope:
+The code of this repository is also in scope:
 
 - <https://github.com/DFXswiss/landing-page>
-- <https://github.com/DFXswiss/frankencoin-wallet>
 
 Other assets outside `dfx.swiss` are not in scope.
 
