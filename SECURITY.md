@@ -111,6 +111,7 @@ severe flaw that is outside the scope.
 No rewards are granted for reported vulnerabilities on these targets:
 
 - The DFX BTC Taro wallet app (Taro app) and its code at <https://github.com/DFXswiss/btc-wallet>
+- The Frankencoin Wallet app and its code at <https://github.com/DFXswiss/frankencoin-wallet>
 - All assets outside `dfx.swiss` that are not listed under [Scope and rewards](#scope-and-rewards)
 - Any 3rd Party-Services (M365, O365, Atlassian, Azure, etc.), also when served under a `dfx.swiss`
   subdomain
