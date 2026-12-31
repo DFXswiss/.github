@@ -7,7 +7,7 @@
 3. High Risk is everything that gives outside persons access to customer data they should not see, or
    control over financial assets they must not have control over.
 
-The exceptions are listed under [Excluded items](#excluded-items) and
+The exceptions are listed under [Explicitly excluded items](#explicitly-excluded-items) and
 [Program-specific rules and intended behavior](#program-specific-rules-and-intended-behavior).
 
 ## About this document
@@ -42,7 +42,8 @@ legal guidelines that apply to all participants.
 ## Scope and rewards
 
 In principle, everything reachable under the domain `dfx.swiss` is in scope: the domain itself and
-all of its subdomains, except for the [excluded items](#excluded-items). Examples:
+all of its subdomains, except for the [explicitly excluded items](#explicitly-excluded-items).
+Examples:
 
 - <https://api.dfx.swiss/> — the DFX API, an especially relevant target
 - <https://app.dfx.swiss/> — the DFX web app (buy, sell, swap, KYC, support)
@@ -106,15 +107,12 @@ control over financial assets, for example:
 Low Risk is a weakness without a demonstrated effect on customers, their data or their funds, or a
 severe flaw that is outside the scope.
 
-## Excluded items
+## Explicitly excluded items
 
 - The DFX BTC Taro wallet app (Taro app) and its code at <https://github.com/DFXswiss/btc-wallet>
-- The Frankencoin Wallet app and its code at <https://github.com/DFXswiss/frankencoin-wallet>
-- All assets outside `dfx.swiss` that are not listed under [Scope and rewards](#scope-and-rewards)
-- Code forked from external repositories and forked files left untouched
-- Code intended for demo, testing purpose (non-production code); this refers to code, not to the
-  development environment, which is in scope
-- The staging environment: staging hosts under `dfx.swiss` do not count
+- The Frankencoin Wallet
+- The dEURO Wallet
+- GitHub repositories that belong to our organisation but are not in use
 
 ## Program-specific rules and intended behavior
 
