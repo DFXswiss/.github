@@ -51,9 +51,28 @@ Examples:
 - <https://docs.dfx.swiss/> — the DFX.swiss documentation
 - <https://dev.api.dfx.swiss/> — the development environment of the DFX API
 
-The code of this repository is also in scope:
+**GitHub repositories** whose code is also in scope:
 
+Public repositories
+
+- <https://github.com/DFXswiss/app>
+- <https://github.com/DFXswiss/packages>
+- <https://github.com/DFXswiss/api>
+- <https://github.com/DFXswiss/docs>
 - <https://github.com/DFXswiss/landing-page>
+
+Private repositories
+
+- `DFXswiss/backend`
+- `DFXswiss/intern`
+- `DFXswiss/dashboard`
+- `dfxserver/dfxcore`
+- `dfxserver/cloudflare`
+
+In exceptional cases, DFX.swiss may also grant bug bounty participants it already knows access to the
+private repositories, subject to additional conditions.
+
+Projects that are not on this list of GitHub repositories are excluded.
 
 Other assets outside `dfx.swiss` are not in scope.
 
@@ -63,11 +82,11 @@ person access to, which financial assets it gives them control over, or what har
 
 Rewards in CHF per risk level and severity.
 
-| Risk level  | Low     | Medium       | High           | Critical        |
-| ----------- | ------- | ------------ | -------------- | --------------- |
-| High Risk   | CHF 500 | CHF 500-5120 | CHF 5120-20000 | CHF 20000-50000 |
-| Medium Risk | CHF 300 | CHF 300-1280 | CHF 1280-5120  | CHF 5120-10000  |
-| Low Risk    | CHF 100 | CHF 100      | CHF 100-256    | CHF 256-500     |
+| Risk level  | Low     | Medium        | High             | Critical          |
+| ----------- | ------- | ------------- | ---------------- | ----------------- |
+| High Risk   | CHF 500 | CHF 500-5'120 | CHF 5'120-20'000 | CHF 20'000-50'000 |
+| Medium Risk | CHF 300 | CHF 300-1'280 | CHF 1'280-5'120  | CHF 5'120-10'000  |
+| Low Risk    | CHF 100 | CHF 100       | CHF 100-256      | CHF 256-500       |
 
 ### High Risk
 
@@ -92,7 +111,7 @@ control over financial assets they must not have control over.
 Eligibility for High Risk requires a demonstrated, practical impact on financial assets or customer
 data. Theoretical impact alone does not qualify. The bounty is determined based on severity,
 exploitability and the demonstrated exposure of funds or customer data. The maximum bounty of CHF
-50000 is reserved for vulnerabilities with exceptional impact on funds or customer data.
+50'000 is reserved for vulnerabilities with exceptional impact on funds or customer data.
 
 ### Medium Risk
 
@@ -105,7 +124,7 @@ control over financial assets, for example:
 ### Low Risk
 
 Low Risk is a weakness without a demonstrated effect on customers, their data or their funds, or a
-severe flaw that is outside the scope.
+severe flaw that is outside the scope but could cause reputational damage to DFX.swiss.
 
 ## Explicitly excluded items
 
@@ -131,13 +150,10 @@ identifier in the URL is what grants access to it, in the same way as a shared l
 For OpenCryptoPay payments configured with `minCompletionStatus = TX_MEMPOOL`, merchants explicitly
 accept the risk of releasing goods or services based on a provisional payment state.
 
-### Issues that are already documented
-
-Issues already documented in source code comments (for example TODO, FIXME), public issues or
-development roadmaps are not eligible.
-
-Reason: DFX.swiss develops in public; an issue that is already documented there is known and not a
-new finding.
+Defrauding a service provider by means of a double spend is a criminal offence and will most likely
+be prosecuted by the public prosecutor under Swiss law. Do not even think of carrying out an on-chain
+mempool double spend in order to get a bug bounty, you will very likely make yourself liable to
+prosecution.
 
 ### Findings that require a compromised third party
 
@@ -148,18 +164,13 @@ Reason: such a finding presupposes a successful attack on a party outside this p
 
 ### Transaction details in WalletConnect confirmation dialogs
 
-Missing or incomplete transaction details in WalletConnect confirmation dialogs are not eligible,
-unless the transaction differs from what is presented to the user.
+Missing or incomplete transaction details in WalletConnect confirmation dialogs are not eligible.
 
-Reason: the transaction that is executed is the one that is shown; the missing detail alone causes no
-harm.
+### Features that are switched off
 
-## Acknowledgement
-
-DFX.swiss may give public acknowledgment to individuals who have identified significant
-vulnerabilities under the program and received bounties. On DFX.swiss acknowledge, Compass might
-also choose to acknowledge you on websites or printed materials, unless you specifically request
-your name to be excluded.
+DFX repositories contain feature switches to activate and deactivate functions. All functions that
+are deactivated on production according to the main branch are, of course, excluded from the bug
+bounty program, because they are not in active service.
 
 ## References
 
