@@ -111,8 +111,6 @@ severe flaw that is outside the scope.
 - The DFX BTC Taro wallet app (Taro app) and its code at <https://github.com/DFXswiss/btc-wallet>
 - The Frankencoin Wallet app and its code at <https://github.com/DFXswiss/frankencoin-wallet>
 - All assets outside `dfx.swiss` that are not listed under [Scope and rewards](#scope-and-rewards)
-- Any 3rd Party-Services (M365, O365, Atlassian, Azure, etc.), also when served under a `dfx.swiss`
-  subdomain
 - Code forked from external repositories and forked files left untouched
 - Code intended for demo, testing purpose (non-production code); this refers to code, not to the
   development environment, which is in scope
