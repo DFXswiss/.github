@@ -103,7 +103,8 @@ financial assets, for example:
 
 ### Low Risk
 
-Low Risk is a weakness without a demonstrated effect on customers, their data or their funds.
+Low Risk is a weakness without a demonstrated effect on customers, their data or their funds, or a
+severe flaw that is outside the scope.
 
 ## Excluded items
 
