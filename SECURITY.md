@@ -129,13 +129,7 @@ identifier in the URL is what grants access to it, in the same way as a shared l
 ### OpenCryptoPay payments with `minCompletionStatus = TX_MEMPOOL`
 
 For OpenCryptoPay payments configured with `minCompletionStatus = TX_MEMPOOL`, merchants explicitly
-accept the risk of releasing goods or services based on a provisional payment state and are expected
-to verify the correct final settlement during reconciliation. Reports are not eligible where the
-demonstrated impact is limited to missing, incorrect, false, or manipulated provisional settlement
-information within this accepted risk.
-
-Reason: merchants choose this setting knowingly to trade the finality of a payment for speed at the
-point of sale; the final settlement remains verifiable.
+accept the risk of releasing goods or services based on a provisional payment state.
 
 ### Issues that are already documented
 
