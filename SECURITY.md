@@ -58,7 +58,7 @@ Other assets outside `dfx.swiss` are not in scope.
 
 **DFX.swiss regards customer data and funds as especially worth protecting.** The risk level of a
 finding therefore depends only on its impact, that is, on what it gives an outside person access to
-or what harm it causes. It never depends on the domain, host or repository where it was found.
+or what harm it causes.
 
 Rewards in CHF per risk level and severity.
 
