@@ -49,16 +49,6 @@ all of its subdomains, except for the [excluded items](#excluded-items). Example
 - <https://docs.dfx.swiss/> — the DFX.swiss documentation
 - <https://dev.api.dfx.swiss/> — the development environment of the DFX API
 
-The development environment under `dfx.swiss` is in scope: whatever can be abused there, for example
-on <https://dev.api.dfx.swiss/>, is eligible for the bug bounty. You do not have to attack the
-production infrastructure. The staging environment does not count, see
-[Excluded items](#excluded-items).
-
-A finding demonstrated in the development environment is rated as if it had been demonstrated in
-production, provided the same flaw exists in production. A flaw that exists only in the development
-environment, for example in test configuration, test accounts or test data, is rated Low Risk at
-most.
-
 The code of these repositories is also in scope:
 
 - <https://github.com/DFXswiss/landing-page>
