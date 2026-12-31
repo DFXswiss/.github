@@ -28,7 +28,8 @@ request, so the git history of this file is its change log.
 - **Vulnerabilities:** submit them through the Hacking-Lab bug bounty platform:
   <https://bugbounty.hacking-lab.com/bugbounty> (program "DFX.swiss").
 - **Security incidents** (for example a compromised account or a suspicious transaction): contact
-  the DFX.swiss support team at <https://app.dfx.swiss/support>.
+  the DFX.swiss support team at <https://app.dfx.swiss/support> and choose the request type
+  "Security".
 
 Please do not report vulnerabilities through public GitHub issues, pull requests or discussions.
 
